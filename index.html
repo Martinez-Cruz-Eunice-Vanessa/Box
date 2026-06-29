@@ -1,0 +1,90 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!--
+        Segunda tecnología para diseño de páginas web: Hojas de estilo en cascada
+        CSS. Esta igualmente definida por el organismo internacional
+        La capa de presentación (css) se puede agregar para toda la página, por ejemplo
+        en el <head> del documento html mediante la etiqueta <style></style>
+        Todas las etiquetas del html en una hoja de estilos se conocen como selectores.
+
+        /* comentario */ esto es un comentario en css.
+
+        Los estilos se implementan mediante:  Propiedad : Valor
+        Los estilos utilizan un _modelo de caja con las siguiemtes orientaciones__ 
+        en el orden de las agujas del reloj ( top, right, bottom,left)
+    -->
+    <!--
+        Nota: se recomienda codificar en partes para ver como va cambiando la página,
+        primero la parte del html, luego los estilos de uno en uno para ver los cambios
+    -->
+    <style>
+       
+        *{
+          
+            padding: 0px;     
+            margin: 0PX;      
+        }
+        
+        body {
+             color:white;         
+        }
+        div.contenedor {
+            width: 95%;     
+            margin: 5px auto;  
+            background-color: black ;
+            height: 100vh;     
+        }
+
+        
+        p {
+            margin-left: 5px;     
+            margin-right: 5px;     
+            margin-top: 5px;       
+            margin-bottom: 5px;
+            border: 1px red solid;  
+            padding: 20px;          /* sangría para todas las orientaciones */
+        }
+        
+     
+        p.segundo{
+            margin: 50px;
+            color:tomato;   /* color fomt (letra) */
+            font-family: Verdana, Geneva, Tahoma, sans-serif;  /* tipo font */
+            font-size: 1.2em;  /* 1em = 16px en el tamaño actual, 2em=32px entonces
+                                    1.2em = 20px de tamaño */
+            text-align: justify;       /* para  justificar font */
+            border: 1px yellow dashed;
+        }
+    </style>
+</head>
+<body>
+     <!-- Tenemos un contenedor principal, vamos a utilizar un atributo que había comentado 
+        que es propio de todas las etiquetas, se llama 'class' y definimos los estilos para
+        modificar la capa de presentación y hacer la página web más atractiva 
+     -->
+    <div class="contenedor">
+        <p><strong>Lorem ipsum dolor sit amet consectetur adipisicing elit.</strong> Eos excepturi quaerat officiis ab voluptatem error non laboriosam culpa, corporis deserunt tempore? Praesentium dolore labore odio nulla repudiandae, numquam laudantium provident?
+        Iste repellendus<em>earum aut esse accusamus nisi omnis corrupti fugiat,</em> veniam sint fuga illo doloribus? Animi, tempora delectus. Eaque saepe tempore culpa fugiat obcaecati, inventore libero aperiam earum voluptas accusantium.
+        Assumenda dolorem incidunt at autem ullam perspiciatis nemo distinctio quo soluta, cum id totam saepe ea laborum quidem possimus aperiam odio neque ut maiores a est consectetur nobis unde? Maxime!
+       </p>
+
+       <!-- Vean este segundo parrafo, como ya estas definidos los estilos, entonces se ve de forma similar
+            aunque puedo personalizar otros estilos, de tal manera que se puedan sobre-escribir
+            y nuevamente sería con el atributo 'class' y sus respectivos estilos. 
+       -->
+
+       <p class="segundo">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Obcaecati illum laborum inventore rem magni similique provident consectetur quasi cupiditate eius, ipsa commodi expedita mollitia, facilis pariatur est ducimus atque voluptatibus.
+       Corrupti fugiat debitis dicta, sunt ipsa consequuntur voluptate doloribus soluta voluptatum reprehenderit, a unde earum at cupiditate ad excepturi molestias pariatur perspiciatis fuga doloremque deserunt. Rem, et optio? Voluptatibus, illo.
+       Ducimus quibusdam rerum, unde accusamus similique veritatis, nihil cum magni voluptas magnam amet optio? Illum iure, itaque cumque fuga et est, magnam laborum suscipit quo quidem nisi quia provident maiores.
+       Doloribus ex voluptas aperiam quidem aspernatur consequatur. Sapiente quam provident inventore hic a, fuga nam rerum, accusantium maxime architecto voluptates expedita repudiandae perspiciatis alias dolores culpa. Doloribus harum autem eum?</p>
+            
+    </div>
+        
+</body>
+</html>
